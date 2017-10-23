@@ -1,1 +1,1 @@
-Wireframes Completed, but need to figure out how to get them on this page.
+[Browse Videos Page](https://github.com/raydelpino29/netfix/blob/master/docs/wireframes/Browse-Videos-Page.png)
