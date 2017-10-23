@@ -1,3 +1,4 @@
+```
 {
   entities: {
     videos: {
@@ -46,3 +47,4 @@
     signUp: ["Username Already Taken"]
   }
 };
+```
