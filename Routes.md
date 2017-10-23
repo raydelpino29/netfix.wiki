@@ -1,3 +1,4 @@
+```
 # Backend Routes:
 
 Rails.application.routes.draw do
@@ -22,6 +23,10 @@ end
 <Route to='/login' component={SignUpForm}>
 <Route to='/browse' component={BrowseVideos}>
 <Route to='/search' component={SearchVideos}>
+# optional search params => ?category=:category&query=:query_string'
+# I'm still a bit lost as to how exactly the search component will be implemented
+# with the optional category and search query params. SOS Alex!
 <Route to='/mylist' component={CategoryVideos}>
 <Route to='/video_player/:video_id' component={VideoPlayer}>
 <Route to='/video_info/:video_id' component={VideoShow}>
+```
