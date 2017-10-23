@@ -1,4 +1,4 @@
-create_table "users" do |t|
+`create_table "users" do |t|
   t.string "username", null: false
   t.string "password_digest", null: false
   t.string "session_token", null: false
@@ -39,3 +39,4 @@ create_table "my_list" do |t|
   t.text "video_id", null: false
   t.timestamps
 end
+`
