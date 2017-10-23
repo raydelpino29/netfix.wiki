@@ -1,7 +1,4 @@
-// Do I need a users slice of state?
-// Do I need errors for signUp or is that already taken care of by @user.errors.full_messages?
-
-const sampleState = {
+{
   entities: {
     videos: {
       1: {
