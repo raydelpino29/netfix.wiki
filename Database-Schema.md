@@ -1,47 +1,42 @@
-const sampleState = {
-    entities: {
-      videos: {
-        1: {
-          id: 1,
-          title: "How to Fix a Drawer Knob"
-        }
-      },
-      categories: {
-        1: {
-          id: 1,
-          name: "Music",
-          videoIds: [2,5,12]
-        }
-      },
-      reviews: {
-        1: {
-          id: 1,
-          user_id: 12,
-          video_id: 3,
-          title: "Great for Tuning Your Guitar!",
-          body: "For learning how to tune your guitar in Standard E or Drop D, this video is great for guitarists of all skill levels!",
-          rating: 5
-        }
-      },
-      my_list: {
-        video_ids: [2, 3, 6, 9, 12]
-      },
-      likesAndDislikes: {
-        likesIds: [2, 3, 6, 9, 12],
-        dislikesIds: [4,5,7]
-      }
-    },
-    ui: {
-      dropdown: ['currentDropdown']
-    },
-    session: {
-      currentUser: {
-        id: 1,
-        username: 'coolDude'
-      }
-    },
-    errors: {
-      login: ["Invalid Username/Password Combination"],
-      signUp: ["Username Already Taken"]
-    }
-  };
+`create_table "users" do |t|
+  t.string "username", null: false
+  t.string "password_digest", null: false
+  t.string "session_token", null: false
+  t.timestamps
+end
+
+create_table "videos" do |t|
+  t.string "title", null: false
+  t.integer "category_id", null: false
+  t.text "description", null: false
+  t.timestamps
+end
+
+create_table "reviews" do |t|
+  t.string "title", null: false
+  t.text "body", null: false
+  t.integer "rating"
+  t.integer "user_id", null: false
+  t.integer "video_id", null: false
+  t.timestamps
+end
+
+create_table "categories" do |t|
+  t.string "name", null: false
+  t.text "description", null: false
+  t.timestamps
+end
+
+create_table "likes" do |t|
+  t.text "user_id", null: false
+  t.string "video_id", null: false
+  t.integer "like_status"
+  t.timestamps
+end
+
+create_table "my_list" do |t|
+  t.string "user_id", null: false
+  t.text "video_id", null: false
+  t.timestamps
+end
+`
